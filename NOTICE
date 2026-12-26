@@ -1,0 +1,30 @@
+VoxCPM2 Voice Studio
+Copyright 2026 Denis Favre
+
+Ce logiciel est distribué sous licence Apache 2.0 (voir LICENSE).
+Il reprend le code de Qwen3-TTS Voice Studio (même auteur, même licence),
+avec VoxCPM2 comme moteur de synthèse vocale.
+
+Il s'appuie sur des logiciels tiers, installés séparément et non inclus
+dans ce dépôt :
+
+  - VoxCPM2 (paquet voxcpm, code et poids du modèle)
+    Copyright OpenBMB / ModelBest — licence Apache 2.0
+    https://github.com/OpenBMB/VoxCPM
+
+  - Hugging Face transformers — licence Apache 2.0
+    https://github.com/huggingface/transformers
+
+  - Whisper large-v3-turbo (OpenAI), modèle de reconnaissance vocale
+    téléchargé au premier usage de la transcription — licence MIT
+    https://huggingface.co/openai/whisper-large-v3-turbo
+
+  - PyTorch — licence BSD
+    https://pytorch.org
+
+  - triton-windows — licence MIT
+    https://github.com/woct0rdho/triton-windows
+
+  - FFmpeg — licences LGPL / GPL selon la compilation, programme externe
+    appelé en ligne de commande
+    https://ffmpeg.org
